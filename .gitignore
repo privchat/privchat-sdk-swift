@@ -1,0 +1,15 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# UniFFI / XCFramework 构建产物
+generated/
+*.xcframework/
+
+# Xcode (如后续添加 Xcode 工程)
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store
